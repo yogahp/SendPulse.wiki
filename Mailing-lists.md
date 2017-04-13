@@ -1,6 +1,6 @@
 ### Initialize 
 ```ruby
-require 'sendpulse/mailing_list'
+require 'sendpulse/email_service/mailing_list'
 
 mailinglist = SendPulse::EmailService::MailingList.new(your_client_id, your_client_secret, 'https', nil)
 ```
