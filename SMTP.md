@@ -1,0 +1,32 @@
+### Initialize
+```ruby
+require 'sendpulse/smtp_service'
+
+smtp_service = SendPulse::SmtpService.new(your_client_id, your_client_secret, 'https', nil)
+```
+
+### Send Email
+```ruby
+email = {
+  html: '<html><body><h1>HTML</h1></body></html>',
+  text: 'Text',
+  subject: 'Subject',
+  from: {
+    name: 'Sender Name',
+    email: 'sender@example.com'
+  },
+  to: [
+    {
+      name: 'Receiver Name',
+      email: 'receiver@example.com'
+    }
+  ]
+}
+
+smtp_service.send_email(email)
+```
+
+### Retrieve Emails
+```ruby
+smtp_service.retrieve_emails
+```
