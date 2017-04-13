@@ -5,7 +5,7 @@ require 'sendpulse/smtp_service'
 smtp_service = SendPulse::SmtpService.new(your_client_id, your_client_secret, 'https', nil)
 ```
 
-### Send Email
+### Sending an email
 ```ruby
 email = {
   html: '<html><body><h1>HTML</h1></body></html>',
@@ -26,7 +26,7 @@ email = {
 smtp_service.send_email(email)
 ```
 
-### Retrieve Emails
+### Retrieving a list of emails
 ```ruby
 smtp_service.retrieve_emails
 ```
