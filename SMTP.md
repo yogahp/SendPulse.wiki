@@ -31,7 +31,7 @@ smtp_service.send_email(email)
 smtp_service.retrieve_emails
 ```
 
-### Retrieving information for specific email
+### Retrieving information for a specific email
 ```ruby
 smtp_service.get_email(email_id)
 ```
