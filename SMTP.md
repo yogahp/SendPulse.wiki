@@ -35,3 +35,14 @@ smtp_service.retrieve_emails
 ```ruby
 smtp_service.get_email(email_id)
 ```
+
+### Unsubscribing a recipient
+```ruby
+emails = [                                                                                                                                                                                       |~
+           {                                                                                                                                                                                              |~
+             "email": "thenelse.v2@gmail.com",                                                                                                                                                            |~
+             "comment": "comment1"                                                                                                                                                                        |~
+           }                                                                                                                                                                                              |~
+         ]                                                                                                                                                                                                |~
+
+smtp_service.unsubscribe_recipient(emails)                                                                                                                                       ```
